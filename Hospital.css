@@ -1,0 +1,302 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(48, 169, 169);
+    color: white;
+    position: 0%;
+    width: 100%;
+    height: 80px;
+}
+
+ul{
+    display: flex;
+}
+
+ul li{
+    list-style: none;
+}
+
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    margin-inline: 22px;
+}
+
+.logo{
+    font-size: 22px;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    margin-top: 0px;
+    background-color:rgb(48, 169, 169); 
+    padding: 33px;
+}
+
+.main img{
+    width: 710px;
+}
+
+.mainText{
+    margin-top: 44px;
+    color: white;
+}
+
+.mainText h1{
+    font-size: 66px;
+}
+
+.mainText p{
+    margin-top: 22px;
+    text-align: justify;
+}
+
+.mainText button{
+    margin-top: 22px;
+    width: 140px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    border: none;
+}
+
+.head{
+    text-align: center;
+    padding: 88px;
+}
+
+.service{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.service .serviceCard{
+    width: 200px;
+    height: 100px;
+    padding: 25px;
+    border: 2px solid black;
+    text-align: center;
+    margin-inline: 22px;
+    cursor: pointer;
+    margin-top: 22px;
+    
+
+}
+.serviceCard:hover{
+    background-color: rgb(0,74,98);
+}
+
+.serviceCard img{
+    width: 150px;
+    height: 100px;
+     
+}
+
+.serviceCard p{
+    
+}
+
+.doctors{
+    width: 830px;
+    height: 300px;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+}
+
+.team{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin: auto;
+    position: absolute;
+    transition: all 1s ease;
+}
+
+.team img{
+    width: 200px;
+    height: 230px;
+    margin-inline: 20px;
+    
+}
+
+.blogs{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.blogCard{
+    width: 300px;
+    padding: 18px;
+    background-color: rgb(1, 75, 75);
+    text-align: center;
+    color: white;
+    margin-inline: 20px;
+    margin-top: 22px;
+}
+
+.blogsCard img{
+    width: 100%;
+    height: 250px;
+}
+
+.blogCard a{
+    padding: 4px 15px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    position: relative;
+    top: 7px;
+    font-size: 20px;
+}
+
+.form{
+    width: 400px;
+    text-align: center;
+    margin: auto;
+    padding: 22px;
+    background-color: #edecec;
+}
+
+.form input{
+    width: 90%;
+    font-size: 20px;
+    padding: 11px;
+    margin-top: 22px;
+}
+
+.form button{
+    width: 140px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    border: none;
+    margin-top: 22px;
+}
+
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 66px;
+    margin-top: 66px;
+    background-color: black;
+    color: white;
+}
+
+.footer p{
+    margin-top: 22px;
+    
+}
+
+.detailCard{
+    width: 500px;
+    padding: 15px;
+    background-color: lightblue;
+    text-align: center;
+    position: fixed;
+    top: 5%;
+    left: 50%;
+    right: 50%;
+    transform: translate(-50%, 40%);
+}
+
+.detailCard i{
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    font-size: 22px;
+    padding: 11px;
+    cursor: pointer;
+}
+
+.detailCard img{
+    width: 200px;
+    height: 150px;
+}
+
+.detailCard p{
+    text-align: justify;
+}
+
+#bar{
+    display: none;
+    font-size: 25px;
+
+}
+
+@media screen and (max-width:1100px){
+    .main{
+        display: block;
+        text-align: center;
+    }
+    
+}
+
+@media screen and (max-width:760px){
+    .doctors{
+        width: 90%;
+    }
+    .team img{
+        width: 200px;
+        margin-inline: 11px;
+    }
+    .main img{
+        width: 60%;
+    }
+}
+
+@media screen and (max-width:500px){
+    
+    .team img{
+        width: 30%;
+        height: 120px;
+        margin-inline: 11px;
+    }
+
+    .form{
+        width: 60%;
+    }
+    .detailCard{
+        width:50%;
+    }
+}
+
+@media screen and (max-width:900px){
+    
+    ul{
+        display: none;
+    }
+    #bar{
+        display: block;
+    }
+    
+}
+
+@media screen and (max-width:900px){
+    
+    .main h1{
+        font-size: 25px;
+    }
+    
+}
+
