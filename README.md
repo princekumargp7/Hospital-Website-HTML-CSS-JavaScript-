@@ -1,1 +1,1 @@
-# Hospital-Website-HTML-CSS-JavaScript-
+Developed a responsive hospital website with interactive features using HTML, CSS, and JavaScript. Implemented mobile-friendly layouts, appointment forms, and dynamic UI components to improve user experience.# Hospital-Website-HTML-CSS-JavaScript-
